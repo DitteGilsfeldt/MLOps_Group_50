@@ -17,7 +17,7 @@ jobs:
         working-directory: ./MLOps_project  # This tells every step to start inside your project folder
     steps:
       - name: Checkout Code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Auth to Google Cloud
         uses: google-github-actions/auth@v3
